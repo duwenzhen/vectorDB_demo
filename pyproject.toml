@@ -1,0 +1,19 @@
+[tool.poetry]
+name = "vectordb-demo"
+version = "0.1.0"
+description = "A demo project to learn and practice vector databases"
+authors = ["wenzhen"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.11"
+chromadb = "^1.0.20"
+transformers = "^4.46.0"
+torch = "^2.0.0"
+pysqlite3-binary = "^0.5.4"
+python-dotenv = "^1.1.1"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
